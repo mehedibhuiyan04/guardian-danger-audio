@@ -1,0 +1,41 @@
+rank,split_1,split_2,split_3,split_4,split_5,split_6,split_7,split_8,split_9,split_10,app
+1,MFCC 12 (std),MFCC 12 (std),MFCC 12 (std),MFCC 12 (std),MFCC 12 (std),MFCC 12 (std),MFCC 12 (std),MFCC 12 (std),MFCC 12 (std),MFCC 12 (std),MFCC 12 (std)
+2,MFCC 11 (std),MFCC 11 (std),MFCC 11 (std),MFCC 11 (std),MFCC 11 (std),MFCC 11 (std),MFCC 4 (mean),MFCC 11 (std),MFCC 11 (std),MFCC 11 (std),MFCC 11 (std)
+3,MFCC 4 (mean),SpecEntropy_Mean,MFCC 10 (std),MFCC 10 (std),MFCC 10 (std),SpecEntropy_Mean,MFCC 11 (std),MFCC 10 (std),MFCC 10 (std),MFCC 4 (mean),MFCC 10 (std)
+4,MFCC 10 (std),MFCC 10 (std),MFCC 13 (std),MFCC 13 (std),MFCC 13 (std),MFCC 4 (mean),SpecFlux_Mean,MFCC 4 (mean),MFCC 14 (std),MFCC 10 (std),MFCC 13 (std)
+5,MFCC 14 (std),MFCC 4 (mean),MFCC 14 (std),SpecEntropy_Mean,SpecFlux_Mean,MFCC 13 (std),MFCC 10 (std),SpecEntropy_Mean,MFCC 13 (std),SpecFlux_Mean,MFCC 4 (mean)
+6,SpecFlux_Mean,SpecFlux_Mean,SpecEntropy_Mean,MFCC 14 (std),MFCC 14 (std),SpecFlux_Mean,MFCC 13 (std),MFCC 13 (std),SpecEntropy_Mean,MFCC 13 (std),MFCC 14 (std)
+7,SpecEntropy_Mean,MFCC 13 (std),MFCC 4 (mean),MFCC 4 (mean),SpecEntropy_Mean,MFCC 10 (std),Pitch_Mean,SpecFlux_Mean,MFCC 4 (mean),SpecEntropy_Mean,SpecEntropy_Mean
+8,MFCC 13 (std),MFCC 12 (mean),MFCC 7 (std),SpecFlux_Mean,Pitch_Mean,MFCC 14 (std),MFCC 14 (std),MFCC 14 (std),SpecFlux_Mean,MFCC 14 (std),SpecFlux_Mean
+9,MFCC 7 (std),MFCC 14 (std),SpecFlux_Mean,MFCC 12 (mean),MFCC 4 (mean),Pitch_Mean,MFCC 12 (mean),MFCC 12 (mean),MFCC 7 (std),Pitch_Mean,MFCC 12 (mean)
+10,MFCC 9 (std),Pitch_Mean,MFCC 6 (std),MFCC 7 (std),MFCC 12 (mean),MFCC 12 (mean),Energy_Std,MFCC 7 (std),Pitch_Mean,MFCC 12 (mean),MFCC 7 (std)
+11,MFCC 12 (mean),MFCC 7 (std),MFCC 12 (mean),Pitch_Mean,Energy_Std,MFCC 7 (std),MFCC 7 (std),Pitch_Mean,MFCC 12 (mean),Energy_Std,Pitch_Mean
+12,Pitch_Mean,Energy_Std,MFCC 4 (std),Energy_Std,MFCC 7 (std),Energy_Std,RMS_Energy,MFCC 6 (std),MFCC 9 (std),MFCC 7 (std),Energy_Std
+13,SpecRoll_Mean,RMS_Energy,Pitch_Mean,MFCC 6 (std),RMS_Energy,MFCC 5 (mean),SpecEntropy_Mean,MFCC 4 (std),Energy_Std,Energy_Mean,MFCC 9 (std)
+14,Energy_Std,SpecRoll_Mean,SpecRoll_Mean,MFCC 9 (std),MFCC 9 (std),SpecRoll_Mean,Energy_Mean,MFCC 9 (std),MFCC 6 (std),RMS_Energy,MFCC 6 (std)
+15,MFCC 4 (std),Energy_Mean,MFCC 9 (std),Energy_Mean,MFCC 4 (std),MFCC 9 (std),MFCC 6 (std),Energy_Std,SpecRoll_Mean,MFCC 6 (std),SpecRoll_Mean
+16,RMS_Energy,MFCC 6 (std),Energy_Std,MFCC 4 (std),MFCC 6 (std),RMS_Energy,MFCC 5 (mean),SpecRoll_Mean,MFCC 8 (std),MFCC 9 (std),RMS_Energy
+17,MFCC 6 (std),MFCC 5 (mean),Pitch_Std,Pitch_Std,Energy_Mean,MFCC 6 (std),MFCC 4 (std),Pitch_Std,MFCC 5 (mean),SpecRoll_Mean,MFCC 4 (std)
+18,MFCC 8 (std),Pitch_Std,MFCC 8 (std),RMS_Energy,MFCC 5 (std),Energy_Mean,MFCC 9 (std),MFCC 8 (std),MFCC 4 (std),MFCC 4 (std),MFCC 8 (std)
+19,Energy_Mean,MFCC 9 (std),MFCC 5 (std),MFCC 5 (std),Pitch_Std,Pitch_Std,Pitch_Std,Energy_Mean,Pitch_Std,MFCC 8 (std),Energy_Mean
+20,Pitch_Std,MFCC 4 (std),Energy_Mean,SpecRoll_Mean,MFCC 8 (std),MFCC 4 (std),MFCC 3 (std),MFCC 5 (mean),RMS_Energy,Pitch_Std,Pitch_Std
+21,MFCC 5 (mean),MFCC 8 (std),RMS_Energy,MFCC 8 (std),MFCC 5 (mean),MFCC 8 (std),MFCC 8 (std),RMS_Energy,Energy_Mean,MFCC 5 (std),MFCC 5 (std)
+22,MFCC 5 (std),MFCC 8 (mean),MFCC 5 (mean),MFCC 5 (mean),SpecRoll_Mean,MFCC 5 (std),MFCC 5 (std),MFCC 5 (std),MFCC 5 (std),MFCC 5 (mean),MFCC 5 (mean)
+23,MFCC 8 (mean),MFCC 5 (std),MFCC 3 (std),MFCC 3 (std),MFCC 3 (std),MFCC 3 (std),SpecRoll_Mean,MFCC 3 (std),MFCC 8 (mean),MFCC 3 (std),Pitch_Range
+24,MFCC 3 (std),MFCC 9 (mean),MFCC 8 (mean),delta MFCC 2 (std),MFCC 8 (mean),MFCC 9 (mean),MFCC 9 (mean),MFCC 8 (mean),Pitch_Range,MFCC 9 (mean),MFCC 8 (mean)
+25,MFCC 6 (mean),MFCC 6 (mean),MFCC 6 (mean),MFCC 8 (mean),MFCC 9 (mean),MFCC 8 (mean),MFCC 8 (mean),MFCC 9 (mean),MFCC 3 (std),MFCC 8 (mean),MFCC 3 (std)
+26,delta MFCC 4 (std),MFCC 3 (std),MFCC 9 (mean),delta MFCC 4 (std),delta MFCC 4 (std),ZCR_Mean,Pitch_Range,Pitch_Range,MFCC 6 (mean),Pitch_Range,MFCC 9 (mean)
+27,MFCC 9 (mean),delta MFCC 4 (std),Pitch_Range,delta MFCC 3 (std),Pitch_Range,SpecCent_Mean,MFCC 11 (mean),delta MFCC 2 (std),MFCC 9 (mean),delta MFCC 2 (std),MFCC 6 (mean)
+28,Pitch_Range,Pitch_Range,delta MFCC 2 (std),MFCC 6 (mean),delta MFCC 3 (std),delta MFCC 2 (std),MFCC 6 (mean),MFCC 7 (mean),delta MFCC 4 (std),delta MFCC 4 (std),delta MFCC 4 (std)
+29,delta MFCC 3 (std),MFCC 14 (mean),delta MFCC 1 (std),Pitch_Range,delta MFCC 2 (std),delta MFCC 4 (std),delta MFCC 4 (std),MFCC 6 (mean),delta MFCC 3 (std),MFCC 6 (mean),delta MFCC 2 (std)
+30,MFCC 1 (mean),delta MFCC 1 (std),delta MFCC 4 (std),MFCC 9 (mean),MFCC 11 (mean),MFCC 2 (std),MFCC 1 (mean),delta MFCC 1 (std),delta MFCC 2 (std),delta MFCC 1 (std),delta MFCC 3 (std)
+31,MFCC 11 (mean),MFCC 7 (mean),delta MFCC 3 (std),delta MFCC 1 (std),MFCC 6 (mean),Pitch_Range,delta MFCC 2 (std),ZCR_Mean,delta MFCC 1 (std),MFCC 11 (mean),delta MFCC 1 (std)
+32,delta MFCC 2 (std),MFCC 11 (mean),MFCC 11 (mean),MFCC 11 (mean),delta MFCC 12 (std),delta MFCC 1 (std),MFCC 2 (std),MFCC 11 (mean),delta MFCC 12 (std),MFCC 1 (mean),MFCC 11 (mean)
+33,SpecCent_Mean,delta MFCC 3 (std),MFCC 2 (std),MFCC 2 (std),MFCC 1 (mean),MFCC 14 (mean),delta MFCC 3 (std),delta MFCC 4 (std),delta-delta MFCC 2 (std),MFCC 2 (std),SpecCent_Mean
+34,ZCR_Std,MFCC 13 (mean),ZCR_Mean,delta MFCC 12 (std),delta MFCC 13 (std),delta MFCC 3 (std),SpecCent_Mean,MFCC 1 (mean),ZCR_Mean,MFCC 14 (mean),MFCC 7 (mean)
+35,MFCC 7 (mean),delta MFCC 2 (std),MFCC 1 (std),MFCC 1 (mean),delta MFCC 11 (std),MFCC 11 (mean),delta MFCC 1 (std),MFCC 2 (std),MFCC 11 (mean),ZCR_Mean,MFCC 1 (mean)
+36,ZCR_Mean,MFCC 1 (mean),MFCC 1 (mean),ZCR_Mean,MFCC 14 (mean),MFCC 6 (mean),MFCC 14 (mean),delta MFCC 3 (std),MFCC 1 (mean),MFCC 7 (mean),MFCC 2 (std)
+37,delta MFCC 12 (std),MFCC 2 (std),ZCR_Std,delta MFCC 10 (std),delta MFCC 1 (std),MFCC 1 (mean),delta MFCC 10 (std),MFCC 10 (mean),MFCC 2 (std),SpecCent_Mean,delta-delta MFCC 2 (std)
+38,MFCC 2 (std),SpecCent_Mean,SpecCent_Mean,SpecCent_Mean,MFCC 2 (std),MFCC 7 (mean),delta MFCC 12 (std),SpecCent_Mean,delta MFCC 10 (std),delta MFCC 10 (std),delta MFCC 12 (std)
+39,delta-delta MFCC 2 (std),ZCR_Mean,delta MFCC 11 (std),delta-delta MFCC 2 (std),delta MFCC 10 (std),ZCR_Std,MFCC 7 (mean),ZCR_Std,delta MFCC 13 (std),delta MFCC 3 (std),ZCR_Mean
+40,delta MFCC 1 (std),ZCR_Std,delta MFCC 12 (std),ZCR_Std,MFCC 7 (mean),delta MFCC 12 (std),delta MFCC 11 (std),delta-delta MFCC 2 (std),SpecCent_Mean,delta MFCC 13 (std),MFCC 14 (mean)
