@@ -22,13 +22,13 @@ The recording key is `<class>|<file name before the first underscore>`. To use a
 
 | Path | Purpose | Paper |
 |---|---|---|
-| `matlab/preprocess_clips.m`, `matlab/extract_features.m` | preprocessing and the 99 features | III-B |
-| `matlab/rerun_common.m` | splits, grouped folds, normalization, feature ranking, metrics | III-A, III-C |
-| `matlab/run_classifiers.m` | SVM, KNN, decision tree, and AdaBoost over the ten splits | IV-A to IV-C |
-| `matlab/run_yamnet_baseline.m` | YAMNet embeddings with SVMs | IV-C |
-| `matlab/run_noise_clean_training.m`, `matlab/run_noise_multicondition.m` | white and pink noise, reference split | IV-E |
-| `python/nested_tuning.py` | nested hyperparameter tuning | IV-D |
-| `real_noise/` | babble, traffic noise, and reverberation | IV-E, Table V |
+| `matlab/preprocess_clips.m`, `matlab/extract_features.m` | preprocessing and the 99 features | IV-C, IV-D |
+| `matlab/rerun_common.m` | splits, grouped folds, normalization, feature ranking, metrics | IV-B, IV-E, IV-I |
+| `matlab/run_classifiers.m` | SVM, KNN, decision tree, and AdaBoost over the ten splits | IV-F, V-A to V-C |
+| `matlab/run_yamnet_baseline.m` | YAMNet embeddings with SVMs | IV-G, V-C |
+| `matlab/run_noise_clean_training.m`, `matlab/run_noise_multicondition.m` | white and pink noise, reference split | V-E |
+| `python/nested_tuning.py` | nested hyperparameter tuning | V-D |
+| `real_noise/` | babble, traffic noise, and reverberation | V-E, Table V |
 | `results/` | accuracy per split, and all results of the background-sound test | |
 
 The code of the SPWVD baseline and of the mobile application is not included.
